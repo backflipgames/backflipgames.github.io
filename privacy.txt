@@ -1,0 +1,42 @@
+Privacy Policy for games by Backflip Games
+Effective Date: 22.05.2025
+
+Thank you for playing our games. Your privacy is important to us, and we are committed to being transparent about how your data is handled.
+
+
+1. Data Collection
+To help improve gameplay experience, app performance, and support in-game advertising, we collect limited, non-personally identifiable data through third-party services such as Firebase and Google AdMob. This includes:
+
+Basic app usage statistics (e.g., session duration, in-game events)
+Device information (e.g., model, OS version)
+Crash reports (to identify and fix bugs)
+Advertising-related identifiers (such as your device’s Advertising ID) to deliver personalized or non-personalized ads
+This data does not include any personal identifiers such as your name, email, or precise location.
+
+
+2. Third-Party Services
+The following third-party services are used in our games:
+
+Firebase Analytics (by Google LLC): For understanding user engagement and improving gameplay experience.
+Firebase Crashlytics (by Google LLC): For identifying crashes and improving app stability.
+Google AdMob (by Google LLC): For serving in-game advertisements. AdMob may use device identifiers and cookies to provide personalized or non-personalized ads based on your preferences.
+These services may collect certain technical data as outlined above. You can read more about how Google handles data in its services here:
+👉 Google Privacy Policy
+
+
+3. Children's Privacy
+Our games are designed for a general audience and do not knowingly collect personal information from children. If you are a parent or guardian and believe your child has provided personal information, please contact us so we can take appropriate action.
+
+
+4. Unity Engine
+The games are built using the Unity engine. Unity’s analytics and advertising features are not enabled in our current builds. However, Unity may still collect anonymized technical data as part of engine functionality. More about Unity's privacy practices:
+👉 Unity Privacy Policy
+
+
+5. Changes to This Policy
+We may update this privacy policy to reflect changes in our games or services. Any updates will be posted here and may also be communicated through the app or store listing.
+
+
+6. Contact
+If you have any questions about this policy or our data practices, please contact us at:
+📧 contact.backflipgames@gmail.com
